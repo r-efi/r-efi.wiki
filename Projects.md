@@ -1,4 +1,4 @@
-`r-efi` consists of multiple projects. This pages provides a summary of all projects and serves as an overview of what features are available. Please consult the documentation of each project for more details, tutorials, references, and examples how to use them.
+`r-efi` consists of multiple projects. This page provides a summary of all projects and serves as an overview of what features are available. Please consult the documentation of each project for more details, tutorials, references, and examples how to use them.
 
 ### Projects
 
