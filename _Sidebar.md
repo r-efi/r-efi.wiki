@@ -1,17 +1,17 @@
 **Rust UEFI Programming**
 
-* [Introduction](Home)
+* [[Introduction|Home]]
 
 **Projects**
 
-* [Projects Overview](projects)
+* [[Projects Overview|projects]]
   * [⬏ r-efi](https://github.com/r-efi/r-efi)
   * [⬏ r-efi-alloc](https://github.com/r-efi/r-efi-alloc)
   * [⬏ r-efi-string](https://github.com/r-efi/r-efi-string)
 
 **External**
 
-* [Further Reading](Further-Reading)
+* [[Further Reading|Further-Reading]]
   * [⬏ efw](https://github.com/Richard-W/efw)
   * [⬏ uefi-rs](https://github.com/rust-osdev/uefi-rs)
   * [⬏ Specifications](https://www.uefi.org/specifications)
