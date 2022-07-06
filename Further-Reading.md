@@ -12,6 +12,6 @@ The scope of the `r-efi` project is rather limited. It provides access to the UE
 
 # UEFI Resources
 
-* [**Specifications**](https://www.uefi.org/specifications) ([*latest version*](https://uefi.org/sites/default/files/resources/UEFI%20Spec%202.8B%20May%202020.pdf)): *Unified Extensible Firmware Interface Forum*
+* [**Specifications**](https://www.uefi.org/specifications) ([*latest version*](https://uefi.org/sites/default/files/resources/UEFI_Spec_2_9_2021_03_18.pdf)): *Unified Extensible Firmware Interface Forum*
 
   The UEFI Forum provides free, direct access to the UEFI specifications. No registration is needed and the specification is available in PDF format, allowing limited redistribution.
