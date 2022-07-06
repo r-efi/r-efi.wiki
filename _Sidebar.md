@@ -15,4 +15,4 @@
   * [⬏ efw](https://github.com/Richard-W/efw)
   * [⬏ uefi-rs](https://github.com/rust-osdev/uefi-rs)
   * [⬏ Specifications](https://www.uefi.org/specifications)
-    * [⬏ latest version](https://uefi.org/sites/default/files/resources/UEFI%20Spec%202.8B%20May%202020.pdf)
+    * [⬏ latest version](https://uefi.org/sites/default/files/resources/UEFI_Spec_2_9_2021_03_18.pdf)
